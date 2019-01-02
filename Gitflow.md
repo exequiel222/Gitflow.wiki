@@ -1,4 +1,3 @@
-## GitFlow
 ![](https://wac-cdn.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg?cdnVersion=jo)
 
 GitHub Flow es un flujo de trabajo branch-bassed que admite grandes equipos y proyectos donde las implementaciones se realizan con regularidad.
