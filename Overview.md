@@ -1,6 +1,4 @@
-# 1. Checkout workflow
-
-## 1.1 Git Workflow
+# 1.1 Git Workflow
 
 ![](https://t3.ftcdn.net/jpg/01/53/77/02/500_F_153770245_NNZC8FutYG9tqDZjy8C1Y8xCAtccRfCe.jpg)
 
