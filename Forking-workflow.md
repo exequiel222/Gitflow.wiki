@@ -1,4 +1,4 @@
-## 1.1 Forking workflow
+## 1.1 Workflow
 
 En lugar de utilizar un único repositorio del lado del servidor para actuar como la base de código "central", se le da a cada desarrollador un repositorio del lado del servidor. Esto significa que cada colaborador no tiene uno, sino dos repositorios Git: uno privado del lado del servidor asociado a su cuenta, y otro también del lado del servidor pero asociado a la cuenta del dueño del proyecto central. 
 
