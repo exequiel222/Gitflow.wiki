@@ -1,4 +1,5 @@
 # Git-Flow
+* [Home][home]
 * [Workflow][workflow]
   * [GitFlow][gitflow]
   * [ForkedFlow][forkedFlow]
@@ -6,7 +7,7 @@
   * [Día a día][diaadia]
 * [Problemas conocidos][home]
 
-[home]: https://github.com/exequiel222/curso-git/wiki
+[home]: https://github.com/exequiel222/Gitflow/wiki
 [workflow]: https://github.com/exequiel222/Gitflow/wiki/Overview
 [gitflow]: https://github.com/exequiel222/Gitflow/wiki/Gitflow
 [forkedFlow]: https://github.com/exequiel222/Gitflow/wiki/Forking-workflow
