@@ -3,10 +3,11 @@
 * [Workflow][workflow]
   * [GitFlow][gitflow]
   * [ForkedFlow][forkedFlow]
-  * [CheckoutFlow][forkedFlow]
   * [Día a día][diaadia]
+  * [PullRequest][pullrequest]
 * [Problemas conocidos][home]
 
+[pullrequest]: https://github.com/exequiel222/Gitflow/wiki/Pull--request's
 [home]: https://github.com/exequiel222/Gitflow/wiki
 [workflow]: https://github.com/exequiel222/Gitflow/wiki/Overview
 [gitflow]: https://github.com/exequiel222/Gitflow/wiki/Gitflow
